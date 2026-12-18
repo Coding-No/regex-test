@@ -1,0 +1,19 @@
+{
+  "slug": "regex-test",
+  "name": "regex-test",
+  "title": "regex-test",
+  "description": "Try a regex from the shell: matches, capture groups, substitution, match count. Exits 1 on no match.",
+  "topics": [
+    "cli",
+    "regex",
+    "python",
+    "devtools",
+    "testing"
+  ],
+  "license": "MIT",
+  "py_min": "3.9",
+  "entry_point": "regex_test:main",
+  "demo": "python3 regex_test.py '\\d+' 'order 12 item 345' --groups",
+  "test_cmd": "python3 -m pytest -q",
+  "run_cmd": "python3 regex_test.py '\\d+' 'order 12 item 345' --groups"
+}
